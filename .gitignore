@@ -1,0 +1,12 @@
+# .gitignore
+__pycache__/
+*.pyc
+.DS_Store
+
+# Ignore the virtual environment folder
+.venv/
+venv/
+env/
+
+# Ignore sensitive API keys
+.env
